@@ -27,6 +27,7 @@ Swift source file so Xcode links the Swift runtime.
 
 | Package version | CloudX ad-quality connector | AppHarbr SDK |
 | --- | --- | --- |
+| `1390000.0.0` | `1.39.0.0` | `1.39.0` |
 | `1380300.0.0` | `1.38.3.0` | `1.38.3` or later |
 
 The package installs CloudX Core and AppHarbr SDK `1.38.3` or later. Initialize AppHarbr SDK as its own documentation describes. Import `CloudXCore` in the application. The ad-quality connector registers when the application loads.

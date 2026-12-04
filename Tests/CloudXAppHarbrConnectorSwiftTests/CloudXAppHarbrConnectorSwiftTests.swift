@@ -4,7 +4,7 @@ import XCTest
 
 final class CloudXAppHarbrConnectorSwiftTests: XCTestCase {
     func testFrameworkIsLinked() {
-        XCTAssertEqual(CLXAppHarbrConnectorVersion, "1.38.3.0")
+        XCTAssertEqual(CLXAppHarbrConnectorVersion, "1.39.0.0")
         XCTAssertNotNil(NSClassFromString("CLXAppHarbrConnector"))
     }
 }

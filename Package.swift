@@ -20,14 +20,14 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/GeoEdgeSDK/AppHarbrSDK.git",
-            from: "1.38.3"
+            from: "1.39.0"
         ),
     ],
     targets: [
         .binaryTarget(
             name: "CloudXAppHarbrConnector",
-            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-connector-appharbr/releases/download/binary/1380300.0.0/CloudXAppHarbrConnector.xcframework.zip",
-            checksum: "75048ecf9e451a6f20d49cb8d131903681a63fdd819116fccde1e8ac92c257c1"
+            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-connector-appharbr/releases/download/binary/1390000.0.0/CloudXAppHarbrConnector.xcframework.zip",
+            checksum: "8be030050573a188259c4a9bbfbeba5756fa20a0aea6fc095fc5240ed72934b3"
         ),
         .target(
             name: "CloudXAppHarbrConnectorPackage",
