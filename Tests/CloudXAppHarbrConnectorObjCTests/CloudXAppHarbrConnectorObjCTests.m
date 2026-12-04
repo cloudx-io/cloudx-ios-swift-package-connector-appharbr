@@ -8,7 +8,7 @@
 @implementation CloudXAppHarbrConnectorObjCTests
 
 - (void)testFrameworkIsLinked {
-    XCTAssertEqualObjects(CLXAppHarbrConnectorVersion, @"1.38.3.0");
+    XCTAssertEqualObjects(CLXAppHarbrConnectorVersion, @"1.39.0.0");
     XCTAssertNotNil(NSClassFromString(@"CLXAppHarbrConnector"));
 }
 
